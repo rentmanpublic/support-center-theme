@@ -2,6 +2,11 @@
 
 <meta content="width=device-width, initial-scale=1.0" name="viewport" />
 
+{{!-- Zendesk emits its own description on pages that have one (articles), and it
+  comes before this block, so that one wins there. On the home page and custom
+  pages Zendesk emits none and this is the only description. --}}
+<meta name="description" content="{{#is help_center.locale 'nl'}}Helpartikelen, handleidingen en support voor Rentman, software voor materiaalverhuur en eventproductie. Doorzoek het Support Center of neem contact op.{{else}}{{#is help_center.locale 'de'}}Hilfeartikel, Anleitungen und Support für Rentman, Software für Materialvermietung und Eventproduktion. Durchsuche das Support Center oder kontaktiere uns.{{else}}{{#is help_center.locale 'fr'}}Articles d'aide, guides et support pour Rentman, logiciel de location de matériel et de production événementielle. Parcourez le Support Center ou contactez-nous.{{else}}{{#is help_center.locale 'es'}}Artículos de ayuda, guías y soporte para Rentman, software de alquiler de material y producción de eventos. Busca en el Support Center o contáctanos.{{else}}{{#is help_center.locale 'it'}}Articoli di aiuto, guide e supporto per Rentman, software per il noleggio di materiale e la produzione di eventi. Cerca nel Support Center o contattaci.{{else}}Help articles, setup guides and support for Rentman, equipment rental and event production software. Search the Support Center or contact our team.{{/is}}{{/is}}{{/is}}{{/is}}{{/is}}" />
+
 <meta name="google-site-verification" content="XfrSnowWx47RfJullGWnmFr8XoxeCKe6vV36D43FRXk" />
 
 <script type="text/javascript" src="//script.crazyegg.com/pages/scripts/0132/6279.js" async="async" ></script>

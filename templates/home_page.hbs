@@ -8,12 +8,14 @@
 </div>
 
 {{!-- ── HERO ─────────────────────────────────────────────────── --}}
-<h1 class="visibility-hidden">{{help_center.name}}</h1>
 <section class="rm-hero">
   <div class="rm-hero__inner">
-    <div class="rm-hero__heading" aria-hidden="true">
+    {{!-- The visible hero is the page's h1. It used to be an aria-hidden div with a
+      clipped h1 above it repeating the help centre name, so sighted and screen-reader
+      users got different headings and search engines had no real heading to read. --}}
+    <h1 class="rm-hero__heading">
       {{dc 'hp_hero_heading'}}
-    </div>
+    </h1>
     <p class="rm-hero__subtitle" style="display:none">Search 400+ articles across rental, inventory, crew scheduling, and account settings.</p>
 
     <div class="rm-hero__search-wrap">
